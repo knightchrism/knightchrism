@@ -2,7 +2,7 @@
 
 Jacksonville, FL · 23+ years in geospatial · [info@geoknightgis.com](mailto:info@geoknightgis.com)
 
-I have 23+ years of GIS experience building repeatable spatial data pipelines for parcels, flood zones, utility networks, and environmental monitoring. I automate those pipelines with Python, SQL, and PostGIS, and I run audit-first QA/QC that records every finding and leaves source data unchanged.
+I have 23+ years of GIS experience building repeatable spatial data pipelines for parcels, flood zones, utility networks, and environmental monitoring. I automate those pipelines with Python, SQL, PostgreSQL, and PostGIS, and I run audit-first QA/QC that records every finding and leaves source data unchanged.
 
 ---
 
@@ -32,7 +32,7 @@ I have 23+ years of GIS experience building repeatable spatial data pipelines fo
 
 #### Stack
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00e5ff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![PostGIS](https://img.shields.io/badge/PostGIS-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![DuckDB](https://img.shields.io/badge/DuckDB-0d1117?style=flat-square&logo=duckdb&logoColor=00e5ff) ![dbt](https://img.shields.io/badge/dbt-0d1117?style=flat-square&logo=dbt&logoColor=00e5ff) ![GeoPandas](https://img.shields.io/badge/GeoPandas-0d1117?style=flat-square&logo=pandas&logoColor=00e5ff) ![Shapely](https://img.shields.io/badge/Shapely-0d1117?style=flat-square&logoColor=00e5ff) ![Leaflet](https://img.shields.io/badge/Leaflet-0d1117?style=flat-square&logo=leaflet&logoColor=00e5ff) ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=00e5ff) ![ArcGIS](https://img.shields.io/badge/ArcGIS-0d1117?style=flat-square&logoColor=00e5ff) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0d1117?style=flat-square&logo=unrealengine&logoColor=00e5ff) ![Cesium](https://img.shields.io/badge/Cesium-0d1117?style=flat-square&logo=cesium&logoColor=00e5ff)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00e5ff) ![SQL](https://img.shields.io/badge/SQL-0d1117?style=flat-square&logoColor=00e5ff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![PostGIS](https://img.shields.io/badge/PostGIS-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![GIS](https://img.shields.io/badge/GIS-0d1117?style=flat-square&logoColor=00e5ff) ![GDAL](https://img.shields.io/badge/GDAL-0d1117?style=flat-square&logoColor=00e5ff) ![QGIS](https://img.shields.io/badge/QGIS-0d1117?style=flat-square&logo=qgis&logoColor=00e5ff) ![ArcGIS](https://img.shields.io/badge/ArcGIS-0d1117?style=flat-square&logoColor=00e5ff) ![GeoPandas](https://img.shields.io/badge/GeoPandas-0d1117?style=flat-square&logo=pandas&logoColor=00e5ff) ![Shapely](https://img.shields.io/badge/Shapely-0d1117?style=flat-square&logoColor=00e5ff) ![Leaflet](https://img.shields.io/badge/Leaflet-0d1117?style=flat-square&logo=leaflet&logoColor=00e5ff) ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=00e5ff) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0d1117?style=flat-square&logo=unrealengine&logoColor=00e5ff) ![Cesium](https://img.shields.io/badge/Cesium-0d1117?style=flat-square&logo=cesium&logoColor=00e5ff)
 
 ---
 
