@@ -1,8 +1,8 @@
-### Hi, I'm Christopher Knight · Geospatial Data Engineer | AI Agents & MCP
+### Hi, I'm Christopher Knight · Geospatial Data Engineer | GIS QA/QC & Spatial Data Automation
 
 Jacksonville, FL · 23+ years in geospatial · [info@geoknightgis.com](mailto:info@geoknightgis.com)
 
-I turn complex spatial data into reliable systems that AI agents can reason over: parcels, flood zones, census demographics and environmental monitoring. I build tested pipelines with PostGIS, DuckDB and dbt, run audit-first quality checks that never change data silently, and expose the results through MCP servers with governed, read-only tools.
+I have 23+ years of GIS experience building repeatable spatial data pipelines for parcels, flood zones, utility networks, and environmental monitoring. I automate those pipelines with Python, SQL, and PostGIS, and I run audit-first QA/QC that records every finding and leaves source data unchanged.
 
 ---
 
@@ -20,23 +20,22 @@ I turn complex spatial data into reliable systems that AI agents can reason over
 
 | Project | What it does |
 |---|---|
-| **[Nearest Hospital by Real Roads](https://github.com/knightchrism/nearest-hospital-demo)** · [live demo ↗](https://knightchrism.github.io/nearest-hospital-demo/) | LLM + GIS-tools agent that ranks hospitals by real drive time instead of straight-line distance, so it never picks the one across the St. Johns River. Drop a pin anywhere in Jacksonville; OSM + OSMnx + OSRM + Leaflet. |
-| **[Jacksonville Property AI Agent](https://github.com/knightchrism/jax-property-mcp)** | Python MCP server with 5 tools over a 400k+-parcel PostGIS database, used by a local LLM (Ollama) and GitHub Copilot. FEMA flood zones 12,288/12,288 loaded (0 lost), sales 75,878/75,878, 10,552 duplicate addresses removed. Agent eval suite: 4 local LLMs benchmarked (all 8/8), response time cut 2.8x. |
+| **[GeoRescue](https://github.com/knightchrism/georescue)** · [dashboard ↗](https://knightchrism.github.io/georescue/) | Audit-first parcel QA/QC that inspects geometry and attributes, proposes repairs on a copy with a full change log, and checks recorded deeds against GIS (deed OCR, metes-and-bounds, COGO traverses). |
 | **[jax-property-intelligence](https://github.com/knightchrism/jax-property-intelligence)** · [map ↗](https://knightchrism.github.io/jax-property-intelligence/) | PostGIS data platform and QA for 400k+ Duval County parcels, assessor records and addresses, with an interactive Leaflet property explorer. |
-| **[census-pipeline](https://github.com/knightchrism/census-pipeline)** | Census ACS → DuckDB → dbt (tests and docs) → governed metrics served to agents by an MCP server. Covers 67 Florida counties. |
-| **DuvalTwin** · *prototype, in progress* | 3D digital twin of Duval County in Unreal Engine 5.8 (C++) with Cesium for Unreal and self-hosted, offline 3D tiles. OpenStreetMap roads and buildings, 11 Florida tree species at real heights placed by land cover, simulated traffic, boats on the St. Johns River and planes into JAX. |
-| **GeoKnight GIS** · *my GIS business* · [site ↗](https://knightchrism.github.io/) | County-wide address data QC for Florida. |
-| **[GeoRescue](https://github.com/knightchrism/georescue)** · [dashboard ↗](https://knightchrism.github.io/georescue/) | Audit-first parcel QA that checks recorded deeds against GIS (deed OCR, metes-and-bounds, COGO traverses), plus an MCP server. |
 | **[sjrwmd-geodata-qc](https://github.com/knightchrism/sjrwmd-geodata-qc)** · [dashboard ↗](https://knightchrism.github.io/sjrwmd-geodata-qc/) | Rule-based QA/QC of 850 groundwater monitoring stations from an ArcGIS REST service, reviewed on an interactive Leaflet map. |
+| **[sjrwmd-open-data](https://github.com/knightchrism/sjrwmd-open-data)** · [map ↗](https://knightchrism.github.io/sjrwmd-open-data/) | Harvest of 15 SJRWMD GIS layers (727,495 features) from ArcGIS REST into PostGIS, with load-count checks, PMTiles, and GeoPackage, GeoParquet, and CSV downloads. |
+| **[jax-utility-network](https://github.com/knightchrism/jax-utility-network)** · [map ↗](https://knightchrism.github.io/jax-utility-network/) | Water, sewer, and electric network topology QC, valve-isolation and outage traces, sewershed traces, and hydrant-coverage analysis for Jacksonville study areas. Synthetic network layers sit on real streets, parcels, and hydrants. |
+| **[Nearest Hospital by Real Roads](https://github.com/knightchrism/nearest-hospital-demo)** · [live demo ↗](https://knightchrism.github.io/nearest-hospital-demo/) | Network analysis that ranks Jacksonville hospitals by drive time over OSM roads and bridges. Drop a pin anywhere in Duval County to compare drive-time ranking with straight-line distance, including river-crossing cases on the St. Johns. OSM + OSMnx + OSRM + Leaflet. |
+| **[weather-poc](https://github.com/knightchrism/weather-poc)** · [live demo ↗](https://knightchrism.github.io/weather-poc/) | NOAA GFS, HRRR, MRMS radar, and GOES satellite layers reprojected to a common grid, QC-checked, and animated on a MapLibre map over CONUS and Florida. |
 
 ---
 
 #### Stack
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00e5ff) ![MCP](https://img.shields.io/badge/MCP-0d1117?style=flat-square&logo=anthropic&logoColor=00e5ff) ![Ollama](https://img.shields.io/badge/Ollama-0d1117?style=flat-square&logo=ollama&logoColor=00e5ff) ![PostGIS](https://img.shields.io/badge/PostGIS-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![DuckDB](https://img.shields.io/badge/DuckDB-0d1117?style=flat-square&logo=duckdb&logoColor=00e5ff) ![dbt](https://img.shields.io/badge/dbt-0d1117?style=flat-square&logo=dbt&logoColor=00e5ff) ![GeoPandas](https://img.shields.io/badge/GeoPandas-0d1117?style=flat-square&logo=pandas&logoColor=00e5ff) ![Shapely](https://img.shields.io/badge/Shapely-0d1117?style=flat-square&logoColor=00e5ff) ![Leaflet](https://img.shields.io/badge/Leaflet-0d1117?style=flat-square&logo=leaflet&logoColor=00e5ff) ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=00e5ff) ![ArcGIS](https://img.shields.io/badge/ArcGIS-0d1117?style=flat-square&logoColor=00e5ff) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0d1117?style=flat-square&logo=unrealengine&logoColor=00e5ff) ![Cesium](https://img.shields.io/badge/Cesium-0d1117?style=flat-square&logo=cesium&logoColor=00e5ff)
+![Python](https://img.shields.io/badge/Python-0d1117?style=flat-square&logo=python&logoColor=00e5ff) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![PostGIS](https://img.shields.io/badge/PostGIS-0d1117?style=flat-square&logo=postgresql&logoColor=00e5ff) ![DuckDB](https://img.shields.io/badge/DuckDB-0d1117?style=flat-square&logo=duckdb&logoColor=00e5ff) ![dbt](https://img.shields.io/badge/dbt-0d1117?style=flat-square&logo=dbt&logoColor=00e5ff) ![GeoPandas](https://img.shields.io/badge/GeoPandas-0d1117?style=flat-square&logo=pandas&logoColor=00e5ff) ![Shapely](https://img.shields.io/badge/Shapely-0d1117?style=flat-square&logoColor=00e5ff) ![Leaflet](https://img.shields.io/badge/Leaflet-0d1117?style=flat-square&logo=leaflet&logoColor=00e5ff) ![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=flat-square&logo=streamlit&logoColor=00e5ff) ![ArcGIS](https://img.shields.io/badge/ArcGIS-0d1117?style=flat-square&logoColor=00e5ff) ![Unreal Engine](https://img.shields.io/badge/Unreal_Engine-0d1117?style=flat-square&logo=unrealengine&logoColor=00e5ff) ![Cesium](https://img.shields.io/badge/Cesium-0d1117?style=flat-square&logo=cesium&logoColor=00e5ff)
 
 ---
 
 
-**Open to data engineering and GIS/AI roles**, especially geospatial pipelines, agent tooling and MCP.  
+**Open to GIS, geospatial data engineering, and geospatial QA/QC roles.**  
 [Email](mailto:info@geoknightgis.com) · [GitHub](https://github.com/knightchrism) · [GeoKnight GIS](https://knightchrism.github.io/) · [X @geoknight0015](https://x.com/geoknight0015)
